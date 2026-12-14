@@ -1,0 +1,8 @@
+Item,Component,Description,Qty,Notes
+1,ESP32 DevKit,"ESP32-WROOM-32 development board",1,Main controller
+2,SSD1306 OLED,"0.96 inch 128x64 I2C display",1,"Address 0x3C; SDA GPIO21, SCL GPIO22"
+3,MicroSD card module,"SPI interface",1,"CS GPIO5, MOSI GPIO23, MISO GPIO19, SCK GPIO18; check if VCC needs 3.3V or 5V"
+4,MicroSD card,"32 GB or smaller, FAT32",1,Stores video.bin
+5,Breadboard,"830 point",1,For prototyping
+6,Jumper wires,"Dupont, assorted",1 set,10 connections needed
+7,USB cable,"Data cable to match the ESP32 board",1,Power and programming
