@@ -31,7 +31,7 @@ After a lot of trial and error, the final PCB design is here. I learned many new
 
 <img width="1917" height="1021" alt="Screenshot 2026-12-13 113816" src="https://github.com/user-attachments/assets/6ffea6cb-0a38-4f12-b61e-5ee9484f3b93" />
 
-## 14 December 2026: Making the case
+## 14 December 2026: Making the case (2h)
 
 Now the electrical work is done and it's time for some CAD work. I am using Onshape (a browser-based CAD software) to design the case. It was very complicated for me, so I took some help from Claude AI for the measurements and the base case.
 
