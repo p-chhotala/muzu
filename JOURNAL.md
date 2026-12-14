@@ -25,7 +25,7 @@ I had forgotten how to add external footprints in KiCad, so I went through some 
 
 <img width="1917" height="1020" alt="Screenshot 2026-12-12 154906" src="https://github.com/user-attachments/assets/1f98d591-9196-441b-ae76-f4b6b48d7c32" />
 
-## 13 December 2026: PCB design is ready! (3h 30m)
+## 13 December 2026: PCB design is ready (3h 30m)
 
 After a lot of trial and error, the final PCB design is here. I learned many new things about PCB designing. It took almost three and a half hours to completely finish the circuit. It was a very fun experience and I have to do more work on the PCB.
 
