@@ -1,0 +1,10 @@
+Item,Component,Qty,Unit price (INR),Line total (INR),Link,Notes
+1,"ESP32 DevKit (WROOM-32, 38 pin)",1,449,449,https://robu.in/product/esp32-38pin-development-board-wifibluetooth-ultra-low-power-consumption-dual-core/,Main controller
+2,SSD1306 OLED 0.96 inch 128x64,1,239,239,https://robu.in/product/0-96-inch-ssd1306-white-oled-display-module/,Confirm it is the 4-pin I2C version
+3,MicroSD card module,1,39,39,https://robu.in/product/micro-sd-card-module/,SPI; check VCC voltage
+4,MicroSD card SanDisk Ultra 16GB,1,1519,1519,https://robu.in/product/sandisk-ultra-micro-sd-16gb-uhs-i-98mbs-r-class-10-memory-card/,Format FAT32
+5,Breadboard MB102 830 point,1,69,69,https://robu.in/product/mb102-830-points-solderless-prototype-pcb-breadboard-high-quality/,
+6,Jumper wires male-female 40 pcs 20cm,1,49,49,https://robu.in/product/male-to-female-jumper-wires-40pcs-20cm/,Sold as one pack
+7,Micro USB data cable 50cm,1,49,49,https://robu.in/product/50-cm-micro-usb-cable/,Check your ESP32 has a Micro USB port
+,Shipping,,,0,,Robu standard shipping is free from Rs 999
+,Total,,,2413,,Prices from robu.in product pages looked up 14 Dec 2026; recheck before ordering
